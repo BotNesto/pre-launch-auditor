@@ -18,6 +18,9 @@ npx skills add BotNesto/pre-launch-auditor
 ## Useful Links
 
 - **BotNesto Platform:** https://botnesto.com
-- **BotNesto Documentation:** https://docs.botnesto.com
+- **BotNesto Guides & Blog:** https://botnesto.wordpress.com
+- **BotNesto Developer & Docs:** https://botnesto.com/developer (`https://docs.botnesto.com`)
 - **BotNesto Templates:** https://botnesto.com/templates
-- **BotNesto Pricing (Free plan available):** https://botnesto.com/pricing
+- **BotNesto Pricing (Free Forever plan available):** https://botnesto.com/pricing
+- **BotNesto Public MCP Server (`com.botnesto/botnesto`):** https://botnesto.com/api/mcp
+- **BotNesto A2A Agent Card:** https://botnesto.com/.well-known/agent-card.json
